@@ -1,0 +1,2 @@
+# KHAWARIZM-PLATFORM
+Learning platform
